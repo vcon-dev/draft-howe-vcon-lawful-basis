@@ -4,12 +4,12 @@
 
 vCon                                                    T. McCarthy-Howe
 Internet-Draft                                                    VCONIC
-Intended status: Standards Track                             30 May 2026
-Expires: 1 December 2026
+Intended status: Standards Track                         1 December 2026
+Expires: 4 June 2027
 
 
                            vCon Lawful Basis
-                    draft-howe-vcon-lawful-basis-02
+                    draft-howe-vcon-lawful-basis-03
 
 Abstract
 
@@ -68,7 +68,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 1 December 2026.
+   This Internet-Draft will expire on 4 June 2027.
 
 Copyright Notice
 
@@ -903,7 +903,7 @@ Table of Contents
    [CCPA]     State of California, "California Consumer Privacy Act",
               2018, <https://oag.ca.gov/privacy/ccpa>.
 
-   [COSE-ALG] IANA, "COSE Algorithms", May 2026,
+   [COSE-ALG] IANA, "COSE Algorithms", December 2026,
               <https://www.iana.org/assignments/cose/cose.xhtml>.
 
    [FIPS-180-4]
