@@ -2,8 +2,8 @@
 title: "vCon Lawful Basis"
 abbrev: "vCon Lawful Basis"
 category: std
-docname: draft-howe-vcon-lawful-basis-02
-date: 2026-05-30
+docname: draft-howe-vcon-lawful-basis-03
+date: 2026-12-01
 replaces: draft-howe-vcon-consent-00
 ipr: trust200902
 area: "Applications and Real-Time"
